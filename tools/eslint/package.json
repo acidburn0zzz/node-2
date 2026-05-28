@@ -110,7 +110,7 @@
     "shelljs-nodecli": "~0.1.0",
     "sinon": "^1.17.2",
     "through": "^2.3.6",
-    "tmp": "0.0.28"
+    "tmp": "0.2.6"
   },
   "directories": {},
   "dist": {
